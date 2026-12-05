@@ -1,0 +1,4 @@
+dist/
+*.txt
+*.json
+!package.json
